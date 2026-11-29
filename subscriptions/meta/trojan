@@ -123,7 +123,11 @@ proxies:
   - {"name":"🚩CF | 🔴 | trojan | @oneclickvpnkeys | 2","type":"trojan","server":"190.93.246.83","port":443,"udp":false,"password":"GanNiNiangJiBai-Gun","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"ganniniang-hahaha.pages.dev"}
   - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 4","type":"trojan","server":"gary04.1688848.xyz","port":22508,"udp":false,"password":"nCKwZIFgBH","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome","sni":"www.bing.com"}
   - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 5","type":"trojan","server":"gary04.1688848.xyz","port":38663,"udp":false,"password":"nCKwZIFgBH","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome","sni":"www.bing.com"}
-  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 11","type":"trojan","server":"ipfast.kingmna.com","port":443,"udp":false,"password":"Z-jckziI1rW4yrUMorrv0Q","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"cdn.akamai.steamstatic.com"}
+  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 11","type":"trojan","server":"3456f1.cloudflare.182682.xyz","port":443,"udp":false,"password":"531d9e93-53be-4f05-a9c1-33490d4da2f3","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome","sni":"44-ml-1.ccc4vortex.top"}
+  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 12","type":"trojan","server":"ipfast.kingmna.com","port":443,"udp":false,"password":"Z-jckziI1rW4yrUMorrv0Q","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"cdn.akamai.steamstatic.com"}
+  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 13","type":"trojan","server":"47.242.93.89","port":12012,"udp":false,"password":"12012","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome","sni":"ali-hk.b-gfw.cfd"}
+  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 14","type":"trojan","server":"ipfast.kingmna.com","port":443,"udp":false,"password":"Z-jckziI1rW4yrUMorrv0Q","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"cdn.akamai.steamstatic.com"}
+  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 16","type":"trojan","server":"ipfast.kingmna.com","port":443,"udp":false,"password":"Z-jckziI1rW4yrUMorrv0Q","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"cdn.akamai.steamstatic.com"}
 proxy-groups:
   - name: MANUAL
     type: select
@@ -134,6 +138,10 @@ proxy-groups:
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 4'
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 5'
       - '❔XX | 🔴 | trojan | @ConfigsHUB | 11'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 12'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 13'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 14'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 16'
   - name: URL-TEST
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -144,6 +152,10 @@ proxy-groups:
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 4'
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 5'
       - '❔XX | 🔴 | trojan | @ConfigsHUB | 11'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 12'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 13'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 14'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 16'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
@@ -153,6 +165,10 @@ proxy-groups:
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 4'
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 5'
       - '❔XX | 🔴 | trojan | @ConfigsHUB | 11'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 12'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 13'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 14'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 16'
 rule-providers:
   ir: {type: http, format: text, behavior: domain, path: ./ruleset/ir.txt, url: https://github.com/chocolate4u/Iran-clash-rules/releases/latest/download/ir.txt, interval: 86400}
   ads: {type: http, format: text, behavior: domain, path: ./ruleset/ads.txt, url: https://github.com/chocolate4u/Iran-clash-rules/releases/latest/download/ads.txt, interval: 86400}
