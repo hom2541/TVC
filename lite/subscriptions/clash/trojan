@@ -120,6 +120,8 @@ dns:
 proxies:
   - {"name":"🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 4","type":"trojan","server":"gary04.1688848.xyz","port":22508,"udp":false,"password":"nCKwZIFgBH","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome","sni":"www.bing.com"}
   - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 5","type":"trojan","server":"gary04.1688848.xyz","port":38663,"udp":false,"password":"nCKwZIFgBH","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome","sni":"www.bing.com"}
+  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 14","type":"trojan","server":"3456f1.cloudflare.182682.xyz","port":443,"udp":false,"password":"531d9e93-53be-4f05-a9c1-33490d4da2f3","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome","sni":"44-ml-1.ccc4vortex.top"}
+  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 15","type":"trojan","server":"ipfast.kingmna.com","port":443,"udp":false,"password":"Z-jckziI1rW4yrUMorrv0Q","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"cdn.akamai.steamstatic.com"}
 proxy-groups:
   - name: MANUAL
     type: select
@@ -128,6 +130,8 @@ proxy-groups:
       - FALLBACK
       - '🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 4'
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 5'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 14'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 15'
   - name: URL-TEST
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -136,6 +140,8 @@ proxy-groups:
     proxies:
       - '🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 4'
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 5'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 14'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 15'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
@@ -143,6 +149,8 @@ proxy-groups:
     proxies:
       - '🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 4'
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 5'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 14'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 15'
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
   - IP-CIDR,198.18.0.1/16,DIRECT,no-resolve
