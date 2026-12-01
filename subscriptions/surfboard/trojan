@@ -11,11 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🚩CF | 🔴 | trojan | @ConfigsHUB | 4 = trojan, 104.26.7.37, 443, password = d0298536-d670-4045-bbb1-ddd5ea68683e, udp-delay = true, skip-cert-verify = true, sni = azadnet-4tt.pages.dev, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 0 = trojan, 84.32.185.8, 20455, password = 2825c5db-45a2-4ee1-a6d7-122ab188e6f8, udp-delay = true, skip-cert-verify = false, sni = w-mebel.pro, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,🚩CF | 🔴 | trojan | @ConfigsHUB | 4
-URL-TEST = url-test,🚩CF | 🔴 | trojan | @ConfigsHUB | 4
-FALLBACK = fallback,🚩CF | 🔴 | trojan | @ConfigsHUB | 4
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0
+URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0
+FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
