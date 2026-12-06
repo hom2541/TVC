@@ -106,44 +106,56 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇳🇱NL | 🔴 | vless | @rxv2ray | 12",
-                "🇬🇧GB | 🟢 | vless | @proxy_kafee | 0",
-                "🇩🇪DE | 🟢 | vless | @V2rayCollector | 21",
+                "🇫🇮FI | 🟢 | vless | @rxv2ray | 12",
+                "🇳🇱NL | 🔴 | vless | @rxv2ray | 13",
+                "🇳🇱NL | 🟢 | vless | @proxy_kafee | 1",
+                "🇬🇧GB | 🟢 | vless | @proxy_kafee | 2",
+                "🇷🇺RU | 🟢 | vless | @prrofile_purple | 107",
+                "🇳🇱NL | 🟢 | vless | @prrofile_purple | 108",
                 "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 0",
-                "❔XX | 🟢 | vless | @v2rayngvpn | 7",
-                "❔XX | 🟢 | vless | @v2rayngvpn | 8",
+                "❔XX | 🟢 | vless | @v2rayngvpn | 9",
+                "❔XX | 🟢 | vless | @v2rayngvpn | 10",
+                "❔XX | 🟢 | vless | @ConfigsHUB | 8",
                 "❔XX | 🔴 | vless | @Capital_NET | 44",
                 "❔XX | 🔴 | vless | @Capital_NET | 45",
                 "❔XX | 🟢 | vless | @Capoit | 15",
                 "❔XX | 🟢 | vless | @Capoit | 16",
-                "❔XX | 🟢 | vless | @flyv2ray | 9",
+                "❔XX | 🟢 | vless | @FreakConfig | 6",
+                "❔XX | 🟢 | vless | @flyv2ray | 7",
                 "❔XX | 🟢 | vless | @iP_CF | 0",
                 "❔XX | 🟢 | vless | @mehrosaboran | 8",
                 "❔XX | 🔴 | vless | @kiava | 83",
                 "❔XX | 🔴 | vless | @kiava | 84",
-                "❔XX | 🔴 | vless | @nofiltering2 | 15"
+                "❔XX | 🔴 | vless | @nofiltering2 | 15",
+                "❔XX | 🟢 | vless | @proxy_mtm | 22"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇳🇱NL | 🔴 | vless | @rxv2ray | 12",
-                "🇬🇧GB | 🟢 | vless | @proxy_kafee | 0",
-                "🇩🇪DE | 🟢 | vless | @V2rayCollector | 21",
+                "🇫🇮FI | 🟢 | vless | @rxv2ray | 12",
+                "🇳🇱NL | 🔴 | vless | @rxv2ray | 13",
+                "🇳🇱NL | 🟢 | vless | @proxy_kafee | 1",
+                "🇬🇧GB | 🟢 | vless | @proxy_kafee | 2",
+                "🇷🇺RU | 🟢 | vless | @prrofile_purple | 107",
+                "🇳🇱NL | 🟢 | vless | @prrofile_purple | 108",
                 "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 0",
-                "❔XX | 🟢 | vless | @v2rayngvpn | 7",
-                "❔XX | 🟢 | vless | @v2rayngvpn | 8",
+                "❔XX | 🟢 | vless | @v2rayngvpn | 9",
+                "❔XX | 🟢 | vless | @v2rayngvpn | 10",
+                "❔XX | 🟢 | vless | @ConfigsHUB | 8",
                 "❔XX | 🔴 | vless | @Capital_NET | 44",
                 "❔XX | 🔴 | vless | @Capital_NET | 45",
                 "❔XX | 🟢 | vless | @Capoit | 15",
                 "❔XX | 🟢 | vless | @Capoit | 16",
-                "❔XX | 🟢 | vless | @flyv2ray | 9",
+                "❔XX | 🟢 | vless | @FreakConfig | 6",
+                "❔XX | 🟢 | vless | @flyv2ray | 7",
                 "❔XX | 🟢 | vless | @iP_CF | 0",
                 "❔XX | 🟢 | vless | @mehrosaboran | 8",
                 "❔XX | 🔴 | vless | @kiava | 83",
                 "❔XX | 🔴 | vless | @kiava | 84",
-                "❔XX | 🔴 | vless | @nofiltering2 | 15"
+                "❔XX | 🔴 | vless | @nofiltering2 | 15",
+                "❔XX | 🟢 | vless | @proxy_mtm | 22"
             ],
             "url": "https:\/\/www.gstatic.com\/generate_204",
             "interval": "3m",
@@ -166,7 +178,36 @@
             "type": "dns"
         },
         {
-            "tag": "🇳🇱NL | 🔴 | vless | @rxv2ray | 12",
+            "tag": "🇫🇮FI | 🟢 | vless | @rxv2ray | 12",
+            "type": "vless",
+            "server": "16b245t.us15.safetunn.shop",
+            "server_port": 443,
+            "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "tls": {
+                "enabled": true,
+                "server_name": "16b245t.us15.safetunn.shop",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc",
+                    "short_id": "3cf39a81d92c6ad4"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱NL | 🔴 | vless | @rxv2ray | 13",
             "type": "vless",
             "server": "31.77.9.90",
             "server_port": 443,
@@ -195,7 +236,36 @@
             }
         },
         {
-            "tag": "🇬🇧GB | 🟢 | vless | @proxy_kafee | 0",
+            "tag": "🇳🇱NL | 🟢 | vless | @proxy_kafee | 1",
+            "type": "vless",
+            "server": "51.158.206.26",
+            "server_port": 23576,
+            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "tls": {
+                "enabled": true,
+                "server_name": "fuck.rkn",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+                    "short_id": "01"
+                }
+            }
+        },
+        {
+            "tag": "🇬🇧GB | 🟢 | vless | @proxy_kafee | 2",
             "type": "vless",
             "server": "178.107.54.36",
             "server_port": 443,
@@ -224,11 +294,11 @@
             }
         },
         {
-            "tag": "🇩🇪DE | 🟢 | vless | @V2rayCollector | 21",
+            "tag": "🇷🇺RU | 🟢 | vless | @prrofile_purple | 107",
             "type": "vless",
-            "server": "ger1.nihaoschool.space",
-            "server_port": 443,
-            "uuid": "dfcaf0b8-9391-4707-bc39-27f9f0ddc93b",
+            "server": "g2de.velnix-services.ir",
+            "server_port": 1080,
+            "uuid": "250865f0-4a0f-4e2e-8d14-4c39a25d0bef",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "multiplex": {
@@ -238,7 +308,7 @@
             },
             "tls": {
                 "enabled": true,
-                "server_name": "cavestory.one",
+                "server_name": "www6.gameservice-iramn3.com",
                 "insecure": true,
                 "disable_sni": false,
                 "utls": {
@@ -247,8 +317,37 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "0ssZDsKMewnItIntcbR0UAMhNlLWevalGX9t8QlLiic",
-                    "short_id": "813ff385cdf4"
+                    "public_key": "qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI",
+                    "short_id": "307eb35dbf3a5385"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱NL | 🟢 | vless | @prrofile_purple | 108",
+            "type": "vless",
+            "server": "distant.sugarcanecoffee.top",
+            "server_port": 10654,
+            "uuid": "397bdc3b-9204-48d7-9003-5360864eecff",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "tls": {
+                "enabled": true,
+                "server_name": "www.icloud.com",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "S-g0oP36DShii1uPOnZDSEhp_wQghX6h68PgMivOmD4",
+                    "short_id": ""
                 }
             }
         },
@@ -282,7 +381,36 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vless | @v2rayngvpn | 7",
+            "tag": "❔XX | 🟢 | vless | @v2rayngvpn | 9",
+            "type": "vless",
+            "server": "138.124.37.18",
+            "server_port": 443,
+            "uuid": "e5827b6d-aa77-4ab8-a670-24193cfd1ec5",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "tls": {
+                "enabled": true,
+                "server_name": "de-modx.nodexphere.net",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY",
+                    "short_id": ""
+                }
+            }
+        },
+        {
+            "tag": "❔XX | 🟢 | vless | @v2rayngvpn | 10",
             "type": "vless",
             "server": "196.245.153.111",
             "server_port": 443,
@@ -311,11 +439,11 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vless | @v2rayngvpn | 8",
+            "tag": "❔XX | 🟢 | vless | @ConfigsHUB | 8",
             "type": "vless",
-            "server": "138.124.37.18",
-            "server_port": 443,
-            "uuid": "e5827b6d-aa77-4ab8-a670-24193cfd1ec5",
+            "server": "login.arakphone.ir",
+            "server_port": 20530,
+            "uuid": "04031584-4bcb-47a3-a91d-914ffa3dd6c9",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "multiplex": {
@@ -325,17 +453,17 @@
             },
             "tls": {
                 "enabled": true,
-                "server_name": "de-modx.nodexphere.net",
+                "server_name": "farsroid.ir",
                 "insecure": true,
                 "disable_sni": false,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY",
-                    "short_id": ""
+                    "public_key": "xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o",
+                    "short_id": "a66144f6e5932875"
                 }
             }
         },
@@ -456,11 +584,11 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vless | @flyv2ray | 9",
+            "tag": "❔XX | 🟢 | vless | @FreakConfig | 6",
             "type": "vless",
-            "server": "62.210.91.10",
-            "server_port": 23576,
-            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+            "server": "87.58.203.23",
+            "server_port": 8443,
+            "uuid": "23957702-65ba-4b54-b7fd-416a8caf27f9",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "multiplex": {
@@ -470,7 +598,36 @@
             },
             "tls": {
                 "enabled": true,
-                "server_name": "fuck.rkn",
+                "server_name": "nl8.zelviroi.org",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
+                    "short_id": "7da3ba09a037e956"
+                }
+            }
+        },
+        {
+            "tag": "❔XX | 🟢 | vless | @flyv2ray | 7",
+            "type": "vless",
+            "server": "9.247.23.209",
+            "server_port": 443,
+            "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "tls": {
+                "enabled": true,
+                "server_name": "mother-earth.fyi",
                 "insecure": true,
                 "disable_sni": false,
                 "utls": {
@@ -479,8 +636,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-                    "short_id": "01"
+                    "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+                    "short_id": ""
                 }
             }
         },
@@ -640,6 +797,35 @@
                     "enabled": true,
                     "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
                     "short_id": "01"
+                }
+            }
+        },
+        {
+            "tag": "❔XX | 🟢 | vless | @proxy_mtm | 22",
+            "type": "vless",
+            "server": "83.141.71.5",
+            "server_port": 443,
+            "uuid": "0a2204e1-ff34-469d-bfa3-c0a6604e4986",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "tls": {
+                "enabled": true,
+                "server_name": "addons.mozilla.org",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "edge"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o",
+                    "short_id": "1ef51449"
                 }
             }
         }
