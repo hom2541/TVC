@@ -120,8 +120,8 @@
                 "❔XX | 🟢 | vmess | @mftizi | 15",
                 "❔XX | 🟢 | vmess | @mftizi | 16",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
-                "🚩CF | 🟢 | vmess | @v2ray1_ng | 5",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 6",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 1",
+                "❔XX | 🟢 | vmess | @ConfigsHUB | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 2",
                 "❔XX | 🟢 | vmess | @yaney_01 | 3",
@@ -135,9 +135,9 @@
                 "❔XX | 🟢 | vmess | @Hope_Net | 7",
                 "❔XX | 🟢 | vmess | @Hope_Net | 8",
                 "❔XX | 🟢 | vmess | @Hope_Net | 9",
-                "🚩CF | 🟢 | vmess | @FreakConfig | 0",
-                "❔XX | 🟢 | vmess | @FreakConfig | 1",
-                "🚩CF | 🟢 | vmess | @FreakConfig | 9",
+                "❔XX | 🟢 | vmess | @FreakConfig | 2",
+                "🚩CF | 🟢 | vmess | @FreakConfig | 4",
+                "❔XX | 🟢 | vmess | @FreakConfig | 5",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 1",
                 "🚩CF | 🟢 | vmess | @nofiltering2 | 2",
                 "🚩CF | 🟢 | vmess | @nofiltering2 | 4",
@@ -164,8 +164,8 @@
                 "❔XX | 🟢 | vmess | @mftizi | 15",
                 "❔XX | 🟢 | vmess | @mftizi | 16",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
-                "🚩CF | 🟢 | vmess | @v2ray1_ng | 5",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 6",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 1",
+                "❔XX | 🟢 | vmess | @ConfigsHUB | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 2",
                 "❔XX | 🟢 | vmess | @yaney_01 | 3",
@@ -179,9 +179,9 @@
                 "❔XX | 🟢 | vmess | @Hope_Net | 7",
                 "❔XX | 🟢 | vmess | @Hope_Net | 8",
                 "❔XX | 🟢 | vmess | @Hope_Net | 9",
-                "🚩CF | 🟢 | vmess | @FreakConfig | 0",
-                "❔XX | 🟢 | vmess | @FreakConfig | 1",
-                "🚩CF | 🟢 | vmess | @FreakConfig | 9",
+                "❔XX | 🟢 | vmess | @FreakConfig | 2",
+                "🚩CF | 🟢 | vmess | @FreakConfig | 4",
+                "❔XX | 🟢 | vmess | @FreakConfig | 5",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 1",
                 "🚩CF | 🟢 | vmess | @nofiltering2 | 2",
                 "🚩CF | 🟢 | vmess | @nofiltering2 | 4",
@@ -448,11 +448,35 @@
             }
         },
         {
-            "tag": "🚩CF | 🟢 | vmess | @v2ray1_ng | 5",
+            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 1",
             "type": "vmess",
-            "server": "172.67.156.121",
-            "server_port": 443,
-            "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0",
+            "server": "vlesse.fsonwon.tech",
+            "server_port": 8080,
+            "uuid": "1100b632-d82f-4427-ae6b-608cbeb48d46",
+            "security": "auto",
+            "alter_id": 0,
+            "global_padding": false,
+            "authenticated_length": true,
+            "packet_encoding": "",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "transport": {
+                "type": "ws",
+                "path": "\/vmess",
+                "headers": {
+                    "Host": ""
+                }
+            }
+        },
+        {
+            "tag": "❔XX | 🟢 | vmess | @ConfigsHUB | 1",
+            "type": "vmess",
+            "server": "38.91.107.84",
+            "server_port": 1270,
+            "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
             "security": "auto",
             "alter_id": 0,
             "global_padding": false,
@@ -465,37 +489,13 @@
             },
             "tls": {
                 "enabled": true,
-                "server_name": "www.gptcloudai.com",
+                "server_name": "xmfhlpy.com",
                 "insecure": true,
                 "disable_sni": false,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
                 }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/truth",
-                "headers": {
-                    "Host": "www.gptcloudai.com"
-                }
-            }
-        },
-        {
-            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 6",
-            "type": "vmess",
-            "server": "67.220.95.3",
-            "server_port": 18000,
-            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
             }
         },
         {
@@ -809,7 +809,24 @@
             }
         },
         {
-            "tag": "🚩CF | 🟢 | vmess | @FreakConfig | 0",
+            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 2",
+            "type": "vmess",
+            "server": "23.162.200.198",
+            "server_port": 18000,
+            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+            "security": "auto",
+            "alter_id": 0,
+            "global_padding": false,
+            "authenticated_length": true,
+            "packet_encoding": "",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            }
+        },
+        {
+            "tag": "🚩CF | 🟢 | vmess | @FreakConfig | 4",
             "type": "vmess",
             "server": "172.64.145.93",
             "server_port": 443,
@@ -843,7 +860,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 1",
+            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 5",
             "type": "vmess",
             "server": "38.91.107.49",
             "server_port": 18000,
@@ -857,40 +874,6 @@
                 "enabled": false,
                 "protocol": "smux",
                 "max_streams": 32
-            }
-        },
-        {
-            "tag": "🚩CF | 🟢 | vmess | @FreakConfig | 9",
-            "type": "vmess",
-            "server": "172.67.153.127",
-            "server_port": 443,
-            "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "tls": {
-                "enabled": true,
-                "server_name": "www.windowsmsidownloads.com",
-                "insecure": true,
-                "disable_sni": false,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/truth",
-                "headers": {
-                    "Host": "www.windowsmsidownloads.com"
-                }
             }
         },
         {
