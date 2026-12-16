@@ -118,35 +118,27 @@ dns:
     - "https://8.8.4.4/dns-query"
 
 proxies:
-  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 3","type":"trojan","server":"217.217.222.230","port":20003,"udp":false,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"hk.catxstar.com"}
-  - {"name":"🚩CF | 🟢 | trojan | @ConfigsHUB | 4","type":"trojan","server":"104.18.152.219","port":443,"udp":false,"password":"humanity","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"www.ignitelimit.com"}
-  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 10","type":"trojan","server":"mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev","port":443,"udp":false,"password":"2aef2302-fc3f-4e92-81c4-0edea047d6ff","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev"}
+  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 6","type":"trojan","server":"217.217.222.230","port":20003,"udp":false,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"hk.catxstar.com"}
 proxy-groups:
   - name: MANUAL
     type: select
     proxies:
       - URL-TEST
       - FALLBACK
-      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 3'
-      - '🚩CF | 🟢 | trojan | @ConfigsHUB | 4'
-      - '❔XX | 🔴 | trojan | @ConfigsHUB | 10'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 6'
   - name: URL-TEST
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 60
     tolerance: 50
     proxies:
-      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 3'
-      - '🚩CF | 🟢 | trojan | @ConfigsHUB | 4'
-      - '❔XX | 🔴 | trojan | @ConfigsHUB | 10'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 6'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 60
     proxies:
-      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 3'
-      - '🚩CF | 🟢 | trojan | @ConfigsHUB | 4'
-      - '❔XX | 🔴 | trojan | @ConfigsHUB | 10'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 6'
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
   - IP-CIDR,198.18.0.1/16,DIRECT,no-resolve

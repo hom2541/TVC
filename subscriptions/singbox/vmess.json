@@ -131,19 +131,17 @@
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 14",
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 18",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 4",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 7",
-                "🚩CF | 🟢 | vmess | @v2ray1_ng | 9",
-                "❔XX | 🟢 | vmess | @ConfigsHUB | 2",
-                "🚩CF | 🟢 | vmess | @ConfigsHUB | 9",
-                "❔XX | 🟢 | vmess | @ConfigsHUB | 11",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 5",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 8",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 2",
                 "❔XX | 🟢 | vmess | @yaney_01 | 3",
                 "❔XX | 🟢 | vmess | @yaney_01 | 4",
                 "🚩CF | 🟢 | vmess | @yaney_01 | 5",
-                "❔XX | 🟢 | vmess | @FreakConfig | 0",
+                "❔XX | 🟢 | vmess | @FreakConfig | 1",
+                "❔XX | 🟢 | vmess | @FreakConfig | 2",
                 "❔XX | 🟢 | vmess | @FreakConfig | 4",
+                "❔XX | 🟢 | vmess | @FreakConfig | 8",
                 "🚩CF | 🟢 | vmess | @nofiltering2 | 3",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 5",
                 "🚩CF | 🟢 | vmess | @nofiltering2 | 6",
@@ -182,19 +180,17 @@
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 14",
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 18",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 4",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 7",
-                "🚩CF | 🟢 | vmess | @v2ray1_ng | 9",
-                "❔XX | 🟢 | vmess | @ConfigsHUB | 2",
-                "🚩CF | 🟢 | vmess | @ConfigsHUB | 9",
-                "❔XX | 🟢 | vmess | @ConfigsHUB | 11",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 5",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 8",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 2",
                 "❔XX | 🟢 | vmess | @yaney_01 | 3",
                 "❔XX | 🟢 | vmess | @yaney_01 | 4",
                 "🚩CF | 🟢 | vmess | @yaney_01 | 5",
-                "❔XX | 🟢 | vmess | @FreakConfig | 0",
+                "❔XX | 🟢 | vmess | @FreakConfig | 1",
+                "❔XX | 🟢 | vmess | @FreakConfig | 2",
                 "❔XX | 🟢 | vmess | @FreakConfig | 4",
+                "❔XX | 🟢 | vmess | @FreakConfig | 8",
                 "🚩CF | 🟢 | vmess | @nofiltering2 | 3",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 5",
                 "🚩CF | 🟢 | vmess | @nofiltering2 | 6",
@@ -765,7 +761,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 4",
+            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 5",
             "type": "vmess",
             "server": "38.91.107.49",
             "server_port": 18000,
@@ -782,7 +778,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 7",
+            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 8",
             "type": "vmess",
             "server": "57.129.132.223",
             "server_port": 80,
@@ -802,118 +798,6 @@
                 "path": "\/vmess\/",
                 "headers": {
                     "Host": ""
-                }
-            }
-        },
-        {
-            "tag": "🚩CF | 🟢 | vmess | @v2ray1_ng | 9",
-            "type": "vmess",
-            "server": "172.67.156.121",
-            "server_port": 443,
-            "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "tls": {
-                "enabled": true,
-                "server_name": "www.gptcloudai.com",
-                "insecure": true,
-                "disable_sni": false,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/truth",
-                "headers": {
-                    "Host": "www.gptcloudai.com"
-                }
-            }
-        },
-        {
-            "tag": "❔XX | 🟢 | vmess | @ConfigsHUB | 2",
-            "type": "vmess",
-            "server": "67.220.95.3",
-            "server_port": 18000,
-            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            }
-        },
-        {
-            "tag": "🚩CF | 🟢 | vmess | @ConfigsHUB | 9",
-            "type": "vmess",
-            "server": "104.21.3.99",
-            "server_port": 443,
-            "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "tls": {
-                "enabled": true,
-                "server_name": "",
-                "insecure": true,
-                "disable_sni": false,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/truth",
-                "headers": {
-                    "Host": ""
-                }
-            }
-        },
-        {
-            "tag": "❔XX | 🟢 | vmess | @ConfigsHUB | 11",
-            "type": "vmess",
-            "server": "217.217.212.17",
-            "server_port": 1270,
-            "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "tls": {
-                "enabled": true,
-                "server_name": "xmfhlpy.com",
-                "insecure": true,
-                "disable_sni": false,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
                 }
             }
         },
@@ -1068,7 +952,41 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 0",
+            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 1",
+            "type": "vmess",
+            "server": "84.17.41.2",
+            "server_port": 18000,
+            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+            "security": "auto",
+            "alter_id": 0,
+            "global_padding": false,
+            "authenticated_length": true,
+            "packet_encoding": "",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            }
+        },
+        {
+            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 2",
+            "type": "vmess",
+            "server": "38.91.107.49",
+            "server_port": 18000,
+            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+            "security": "auto",
+            "alter_id": 0,
+            "global_padding": false,
+            "authenticated_length": true,
+            "packet_encoding": "",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            }
+        },
+        {
+            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 4",
             "type": "vmess",
             "server": "82.153.62.69",
             "server_port": 11371,
@@ -1095,7 +1013,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 4",
+            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 8",
             "type": "vmess",
             "server": "38.107.234.57",
             "server_port": 80,

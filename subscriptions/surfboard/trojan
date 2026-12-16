@@ -11,13 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🔴 | trojan | @oneclickvpnkeys | 3 = trojan, 217.217.222.230, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = false, sni = hk.catxstar.com, ws = false
-🚩CF | 🟢 | trojan | @ConfigsHUB | 4 = trojan, 104.18.152.219, 443, password = humanity, udp-delay = true, skip-cert-verify = false, sni = www.ignitelimit.com, ws = false
-❔XX | 🔴 | trojan | @ConfigsHUB | 10 = trojan, mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev, 443, password = 2aef2302-fc3f-4e92-81c4-0edea047d6ff, udp-delay = true, skip-cert-verify = false, sni = mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 6 = trojan, 217.217.222.230, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = false, sni = hk.catxstar.com, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 3,🚩CF | 🟢 | trojan | @ConfigsHUB | 4,❔XX | 🔴 | trojan | @ConfigsHUB | 10
-URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 3,🚩CF | 🟢 | trojan | @ConfigsHUB | 4,❔XX | 🔴 | trojan | @ConfigsHUB | 10
-FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 3,🚩CF | 🟢 | trojan | @ConfigsHUB | 4,❔XX | 🔴 | trojan | @ConfigsHUB | 10
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 6
+URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 6
+FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 6
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
