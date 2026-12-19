@@ -11,11 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🔴 | trojan | @ConfigsHUB | 10 = trojan, ja262.magiclampcloud.cn, 59443, password = 23516889fd0914ecce15d80d60365c09, udp-delay = true, skip-cert-verify = false, sni = ja262.magiclampcloud.cn, ws = false
+❔XX | 🟢 | trojan | @ConfigsHUB | 4 = trojan, mf-panel-etke3.mf-c709uy.workers.dev, 443, password = 005b52c5-a12c-4a06-88d4-6413156a73ae, udp-delay = true, skip-cert-verify = false, sni = mf-panel-etke3.mf-c709uy.workers.dev, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @ConfigsHUB | 10
-URL-TEST = url-test,❔XX | 🔴 | trojan | @ConfigsHUB | 10
-FALLBACK = fallback,❔XX | 🔴 | trojan | @ConfigsHUB | 10
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | trojan | @ConfigsHUB | 4
+URL-TEST = url-test,❔XX | 🟢 | trojan | @ConfigsHUB | 4
+FALLBACK = fallback,❔XX | 🟢 | trojan | @ConfigsHUB | 4
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
