@@ -11,11 +11,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
+🇬🇧GB | 🟢 | vmess | @DeamNet_Proxy | 19 = vmess, 57.129.132.223, 80, username = a25cbf11-2908-4a1b-a3a8-9a571777dca3, ws = true, tls = , vmess-aead = true, ws-path = /vmess/, ws-headers = Host:"57.129.132.223", skip-cert-verify = true, tfo = false
 ❔XX | 🟢 | vmess | @yaney_01 | 4 = vmess, ddd47481-0d6f-08b9-7209-b0ddc0c5fa45.oneplus.pub, 80, username = 46cfcfe1-e450-459d-a3ab-9406011ab3eb, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"tms.dingtalk.com", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | vmess | @yaney_01 | 4
-URL-TEST = url-test,❔XX | 🟢 | vmess | @yaney_01 | 4
-FALLBACK = fallback,❔XX | 🟢 | vmess | @yaney_01 | 4
+MANUAL = select,URL-TEST,FALLBACK,🇬🇧GB | 🟢 | vmess | @DeamNet_Proxy | 19,❔XX | 🟢 | vmess | @yaney_01 | 4
+URL-TEST = url-test,🇬🇧GB | 🟢 | vmess | @DeamNet_Proxy | 19,❔XX | 🟢 | vmess | @yaney_01 | 4
+FALLBACK = fallback,🇬🇧GB | 🟢 | vmess | @DeamNet_Proxy | 19,❔XX | 🟢 | vmess | @yaney_01 | 4
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
