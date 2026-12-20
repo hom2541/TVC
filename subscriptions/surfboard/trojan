@@ -11,11 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🟢 | trojan | @ConfigsHUB | 4 = trojan, mf-panel-etke3.mf-c709uy.workers.dev, 443, password = 005b52c5-a12c-4a06-88d4-6413156a73ae, udp-delay = true, skip-cert-verify = false, sni = mf-panel-etke3.mf-c709uy.workers.dev, ws = false
+❔XX | 🟢 | trojan | @ConfigsHUB | 0 = trojan, t21.emnode.top, 8773, password = afb659e0-ffab-471e-b682-696f8c5b3c47, udp-delay = true, skip-cert-verify = false, sni = t21.emnode.top, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | trojan | @ConfigsHUB | 4
-URL-TEST = url-test,❔XX | 🟢 | trojan | @ConfigsHUB | 4
-FALLBACK = fallback,❔XX | 🟢 | trojan | @ConfigsHUB | 4
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | trojan | @ConfigsHUB | 0
+URL-TEST = url-test,❔XX | 🟢 | trojan | @ConfigsHUB | 0
+FALLBACK = fallback,❔XX | 🟢 | trojan | @ConfigsHUB | 0
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
