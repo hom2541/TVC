@@ -120,27 +120,27 @@ dns:
     'RULE-SET:ir,ircidr,geoip:ir,+.ir,+.bonyan.co': ["217.218.155.155", "217.218.127.127", "https://dns.403.online/dns-query", "https://dns.shecan.ir/dns-query"]
 
 proxies:
-  - {"name":"❔XX | 🟢 | trojan | @ConfigsHUB | 0","type":"trojan","server":"t21.emnode.top","port":8773,"udp":false,"password":"afb659e0-ffab-471e-b682-696f8c5b3c47","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"t21.emnode.top"}
+  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 11","type":"trojan","server":"ja304.magiclampcloud.cn","port":59443,"udp":false,"password":"53b0c468a3ef95de5ec22f517072bdcd","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome"}
 proxy-groups:
   - name: MANUAL
     type: select
     proxies:
       - URL-TEST
       - FALLBACK
-      - '❔XX | 🟢 | trojan | @ConfigsHUB | 0'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 11'
   - name: URL-TEST
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 60
     tolerance: 50
     proxies:
-      - '❔XX | 🟢 | trojan | @ConfigsHUB | 0'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 11'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 60
     proxies:
-      - '❔XX | 🟢 | trojan | @ConfigsHUB | 0'
+      - '❔XX | 🔴 | trojan | @ConfigsHUB | 11'
 rule-providers:
   ir: {type: http, format: text, behavior: domain, path: ./ruleset/ir.txt, url: https://github.com/chocolate4u/Iran-clash-rules/releases/latest/download/ir.txt, interval: 86400}
   ads: {type: http, format: text, behavior: domain, path: ./ruleset/ads.txt, url: https://github.com/chocolate4u/Iran-clash-rules/releases/latest/download/ads.txt, interval: 86400}
