@@ -11,14 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🟢 | trojan | @ConfigsHUB | 10 = trojan, 199.232.78.160, 443, password = MItIVPN, udp-delay = true, skip-cert-verify = false, sni = ssl.fastly.com, ws = false
-❔XX | 🟢 | trojan | @ConfigsHUB | 11 = trojan, 199.232.78.101, 443, password = MItIVPN, udp-delay = true, skip-cert-verify = false, sni = ssl.fastly.com, ws = false
-🚩CF | 🔴 | trojan | @ConfigsHUB | 13 = trojan, 188.114.97.6, 443, password = humanity, udp-delay = true, skip-cert-verify = false, sni = www.ignitelimit.com, ws = false
-🚩CF | 🔴 | trojan | @ConfigsHUB | 16 = trojan, 188.114.97.6, 443, password = humanity, udp-delay = true, skip-cert-verify = false, sni = www.ignitelimit.com, ws = false
+❔XX | 🔴 | trojan | @VmessProtocol | 1 = trojan, proxy.csctvawtfagent.com, 443, password = SvCfTrojanbcdd0a945ddc, udp-delay = true, skip-cert-verify = false, sni = proxy.csctvawtfagent.com, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | trojan | @ConfigsHUB | 10,❔XX | 🟢 | trojan | @ConfigsHUB | 11,🚩CF | 🔴 | trojan | @ConfigsHUB | 13,🚩CF | 🔴 | trojan | @ConfigsHUB | 16
-URL-TEST = url-test,❔XX | 🟢 | trojan | @ConfigsHUB | 10,❔XX | 🟢 | trojan | @ConfigsHUB | 11,🚩CF | 🔴 | trojan | @ConfigsHUB | 13,🚩CF | 🔴 | trojan | @ConfigsHUB | 16
-FALLBACK = fallback,❔XX | 🟢 | trojan | @ConfigsHUB | 10,❔XX | 🟢 | trojan | @ConfigsHUB | 11,🚩CF | 🔴 | trojan | @ConfigsHUB | 13,🚩CF | 🔴 | trojan | @ConfigsHUB | 16
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @VmessProtocol | 1
+URL-TEST = url-test,❔XX | 🔴 | trojan | @VmessProtocol | 1
+FALLBACK = fallback,❔XX | 🔴 | trojan | @VmessProtocol | 1
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
