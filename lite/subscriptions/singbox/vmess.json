@@ -109,9 +109,10 @@
                 "🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0",
                 "🇨🇳CN | 🟢 | vmess | @mftizi | 17",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 4",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 6",
                 "❔XX | 🟢 | vmess | @yaney_01 | 4",
                 "❔XX | 🟢 | vmess | @yaney_01 | 5",
-                "❔XX | 🟢 | vmess | @FreakConfig | 8"
+                "❔XX | 🟢 | vmess | @FreakConfig | 7"
             ]
         },
         {
@@ -121,9 +122,10 @@
                 "🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0",
                 "🇨🇳CN | 🟢 | vmess | @mftizi | 17",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 4",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 6",
                 "❔XX | 🟢 | vmess | @yaney_01 | 4",
                 "❔XX | 🟢 | vmess | @yaney_01 | 5",
-                "❔XX | 🟢 | vmess | @FreakConfig | 8"
+                "❔XX | 🟢 | vmess | @FreakConfig | 7"
             ],
             "url": "https:\/\/www.gstatic.com\/generate_204",
             "interval": "3m",
@@ -197,6 +199,30 @@
             }
         },
         {
+            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 6",
+            "type": "vmess",
+            "server": "TR.SwagVip.sbs",
+            "server_port": 11652,
+            "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
+            "security": "auto",
+            "alter_id": 0,
+            "global_padding": false,
+            "authenticated_length": true,
+            "packet_encoding": "",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "transport": {
+                "type": "ws",
+                "path": "\/SwagMeli",
+                "headers": {
+                    "Host": ""
+                }
+            }
+        },
+        {
             "tag": "❔XX | 🟢 | vmess | @yaney_01 | 4",
             "type": "vmess",
             "server": "ddd47481-0d6f-08b9-7209-b0ddc0c5fa45.oneplus.pub",
@@ -255,9 +281,9 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 8",
+            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 7",
             "type": "vmess",
-            "server": "38.91.107.49",
+            "server": "38.110.1.246",
             "server_port": 18000,
             "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
             "security": "auto",
