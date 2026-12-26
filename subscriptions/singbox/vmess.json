@@ -126,8 +126,7 @@
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 15",
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 17",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 0",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 6",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 1",
                 "❔XX | 🟢 | vmess | @ConfigsHUB | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 2",
@@ -170,8 +169,7 @@
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 15",
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 17",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 0",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 6",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 1",
                 "❔XX | 🟢 | vmess | @ConfigsHUB | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 2",
@@ -632,7 +630,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 0",
+            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 1",
             "type": "vmess",
             "server": "67.220.95.3",
             "server_port": 18000,
@@ -646,30 +644,6 @@
                 "enabled": false,
                 "protocol": "smux",
                 "max_streams": 32
-            }
-        },
-        {
-            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 6",
-            "type": "vmess",
-            "server": "TR.SwagVip.sbs",
-            "server_port": 11652,
-            "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/SwagMeli",
-                "headers": {
-                    "Host": ""
-                }
             }
         },
         {
