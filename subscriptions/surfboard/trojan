@@ -11,11 +11,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🚩CF | 🟢 | trojan | @ConfigsHUB | 6 = trojan, 104.16.72.101, 443, password = 6c862415-30d2-4813-8e49-42e99a0bd415, udp-delay = true, skip-cert-verify = false, sni = space.byu.id.yxls.eu.cc, ws = false
+🚩CF | 🔴 | trojan | @ConfigsHUB | 1 = trojan, 104.18.35.86, 443, password = humanity, udp-delay = true, skip-cert-verify = false, sni = www.volumerOot.coM., ws = false
+🚩CF | 🔴 | trojan | @ConfigsHUB | 2 = trojan, 188.114.97.6, 443, password = humanity, udp-delay = true, skip-cert-verify = false, sni = www.calmlunch.com, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,🚩CF | 🟢 | trojan | @ConfigsHUB | 6
-URL-TEST = url-test,🚩CF | 🟢 | trojan | @ConfigsHUB | 6
-FALLBACK = fallback,🚩CF | 🟢 | trojan | @ConfigsHUB | 6
+MANUAL = select,URL-TEST,FALLBACK,🚩CF | 🔴 | trojan | @ConfigsHUB | 1,🚩CF | 🔴 | trojan | @ConfigsHUB | 2
+URL-TEST = url-test,🚩CF | 🔴 | trojan | @ConfigsHUB | 1,🚩CF | 🔴 | trojan | @ConfigsHUB | 2
+FALLBACK = fallback,🚩CF | 🔴 | trojan | @ConfigsHUB | 1,🚩CF | 🔴 | trojan | @ConfigsHUB | 2
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL

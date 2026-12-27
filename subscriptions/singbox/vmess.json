@@ -119,12 +119,10 @@
                 "❔XX | 🟢 | vmess | @mftizi | 14",
                 "❔XX | 🟢 | vmess | @mftizi | 15",
                 "❔XX | 🟢 | vmess | @mftizi | 16",
-                "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 0",
-                "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 2",
-                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 13",
-                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 14",
-                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 15",
-                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 17",
+                "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 5",
+                "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 7",
+                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 18",
+                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 19",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
                 "❔XX | 🟢 | vmess | @v2ray1_ng | 4",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
@@ -162,12 +160,10 @@
                 "❔XX | 🟢 | vmess | @mftizi | 14",
                 "❔XX | 🟢 | vmess | @mftizi | 15",
                 "❔XX | 🟢 | vmess | @mftizi | 16",
-                "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 0",
-                "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 2",
-                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 13",
-                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 14",
-                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 15",
-                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 17",
+                "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 5",
+                "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 7",
+                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 18",
+                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 19",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
                 "❔XX | 🟢 | vmess | @v2ray1_ng | 4",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
@@ -429,7 +425,7 @@
             }
         },
         {
-            "tag": "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 0",
+            "tag": "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 5",
             "type": "vmess",
             "server": "104.21.91.53",
             "server_port": 8443,
@@ -463,7 +459,7 @@
             }
         },
         {
-            "tag": "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 2",
+            "tag": "🚩CF | 🟢 | vmess | @DeamNet_Proxy | 7",
             "type": "vmess",
             "server": "172.66.203.67",
             "server_port": 443,
@@ -497,7 +493,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @DeamNet_Proxy | 13",
+            "tag": "❔XX | 🟢 | vmess | @DeamNet_Proxy | 18",
             "type": "vmess",
             "server": "guanwang.awsno.com",
             "server_port": 443,
@@ -531,7 +527,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @DeamNet_Proxy | 14",
+            "tag": "❔XX | 🟢 | vmess | @DeamNet_Proxy | 19",
             "type": "vmess",
             "server": "168.138.43.75",
             "server_port": 80,
@@ -551,64 +547,6 @@
                 "path": "\/cctv13.m3u8",
                 "headers": {
                     "Host": "168.138.43.75"
-                }
-            }
-        },
-        {
-            "tag": "❔XX | 🟢 | vmess | @DeamNet_Proxy | 15",
-            "type": "vmess",
-            "server": "152.67.8.205",
-            "server_port": 80,
-            "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/",
-                "headers": {
-                    "Host": "152.67.8.205"
-                }
-            }
-        },
-        {
-            "tag": "❔XX | 🟢 | vmess | @DeamNet_Proxy | 17",
-            "type": "vmess",
-            "server": "www.gptcloudai.com",
-            "server_port": 443,
-            "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "tls": {
-                "enabled": true,
-                "server_name": "www.gptcloudai.com",
-                "insecure": true,
-                "disable_sni": false,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/truth",
-                "headers": {
-                    "Host": "www.gptcloudai.com"
                 }
             }
         },
