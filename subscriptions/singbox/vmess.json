@@ -126,16 +126,15 @@
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 15",
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 17",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 1",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 7",
-                "❔XX | 🟢 | vmess | @ConfigsHUB | 1",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 2",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 2",
                 "❔XX | 🟢 | vmess | @yaney_01 | 3",
                 "❔XX | 🟢 | vmess | @yaney_01 | 4",
                 "🚩CF | 🟢 | vmess | @yaney_01 | 5",
-                "🚩CF | 🟢 | vmess | @FreakConfig | 0",
-                "❔XX | 🟢 | vmess | @FreakConfig | 1",
+                "❔XX | 🟢 | vmess | @FreakConfig | 0",
+                "🚩CF | 🟢 | vmess | @FreakConfig | 1",
+                "❔XX | 🟢 | vmess | @FreakConfig | 3",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 1",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 3",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 5",
@@ -170,16 +169,15 @@
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 15",
                 "❔XX | 🟢 | vmess | @DeamNet_Proxy | 17",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 0",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 1",
-                "❔XX | 🟢 | vmess | @v2ray1_ng | 7",
-                "❔XX | 🟢 | vmess | @ConfigsHUB | 1",
+                "❔XX | 🟢 | vmess | @v2ray1_ng | 2",
                 "❔XX | 🟢 | vmess | @yaney_01 | 1",
                 "❔XX | 🟢 | vmess | @yaney_01 | 2",
                 "❔XX | 🟢 | vmess | @yaney_01 | 3",
                 "❔XX | 🟢 | vmess | @yaney_01 | 4",
                 "🚩CF | 🟢 | vmess | @yaney_01 | 5",
-                "🚩CF | 🟢 | vmess | @FreakConfig | 0",
-                "❔XX | 🟢 | vmess | @FreakConfig | 1",
+                "❔XX | 🟢 | vmess | @FreakConfig | 0",
+                "🚩CF | 🟢 | vmess | @FreakConfig | 1",
+                "❔XX | 🟢 | vmess | @FreakConfig | 3",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 1",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 3",
                 "❔XX | 🟢 | vmess | @nofiltering2 | 5",
@@ -632,50 +630,9 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 1",
+            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 2",
             "type": "vmess",
             "server": "67.220.95.3",
-            "server_port": 18000,
-            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            }
-        },
-        {
-            "tag": "❔XX | 🟢 | vmess | @v2ray1_ng | 7",
-            "type": "vmess",
-            "server": "TR.SwagVip.sbs",
-            "server_port": 11652,
-            "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/SwagMeli",
-                "headers": {
-                    "Host": ""
-                }
-            }
-        },
-        {
-            "tag": "❔XX | 🟢 | vmess | @ConfigsHUB | 1",
-            "type": "vmess",
-            "server": "38.91.107.49",
             "server_port": 18000,
             "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
             "security": "auto",
@@ -840,7 +797,24 @@
             }
         },
         {
-            "tag": "🚩CF | 🟢 | vmess | @FreakConfig | 0",
+            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 0",
+            "type": "vmess",
+            "server": "38.110.1.246",
+            "server_port": 18000,
+            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+            "security": "auto",
+            "alter_id": 0,
+            "global_padding": false,
+            "authenticated_length": true,
+            "packet_encoding": "",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            }
+        },
+        {
+            "tag": "🚩CF | 🟢 | vmess | @FreakConfig | 1",
             "type": "vmess",
             "server": "104.21.3.99",
             "server_port": 443,
@@ -874,7 +848,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 1",
+            "tag": "❔XX | 🟢 | vmess | @FreakConfig | 3",
             "type": "vmess",
             "server": "38.91.107.49",
             "server_port": 18000,
