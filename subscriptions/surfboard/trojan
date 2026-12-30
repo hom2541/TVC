@@ -11,11 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🔴 | trojan | @ConfigsHUB | 3 = trojan, 2a06, 443, password = SvCfTrojanbcdd0a945ddc, udp-delay = true, skip-cert-verify = false, sni = proxy.csctvawtfagent.com, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 0 = trojan, 91.228.155.198, 8443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = 62edj.njxo.xha.6a.10081.cc.cd, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @ConfigsHUB | 3
-URL-TEST = url-test,❔XX | 🔴 | trojan | @ConfigsHUB | 3
-FALLBACK = fallback,❔XX | 🔴 | trojan | @ConfigsHUB | 3
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0
+URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0
+FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
