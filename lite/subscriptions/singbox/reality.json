@@ -108,15 +108,14 @@
                 "URL-TEST",
                 "🇩🇪DE | 🟢 | vless | @shh_proxy | 10",
                 "❔XX | 🟢 | vless | @rxv2ray | 15",
-                "🇺🇸US | 🔴 | vless | @proxy_kafee | 2",
-                "🇩🇪DE | 🔴 | vless | @proxy_kafee | 3",
-                "🇫🇮FI | 🟢 | vless | @V2rayCollector | 32",
+                "🇷🇺RU | 🟢 | vless | @proxy_kafee | 1",
+                "🇫🇮FI | 🟢 | vless | @V2rayCollector | 36",
                 "❔XX | 🟢 | vless | @Outline_Vpn | 12",
                 "🇫🇷FR | 🟢 | vless | @Outline_Vpn | 13",
-                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 2",
-                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 3",
+                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 4",
+                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 5",
                 "❔XX | 🟢 | vless | @v2rayngvpn | 9",
-                "❔XX | 🟢 | vless | @v2ray1_ng | 8",
+                "❔XX | 🟢 | vless | @v2ray1_ng | 9",
                 "❔XX | 🟢 | vless | @lrnbymaa | 5",
                 "❔XX | 🟢 | vless | @lrnbymaa | 6",
                 "❔XX | 🟢 | vless | @proxystore11 | 5",
@@ -136,15 +135,14 @@
             "outbounds": [
                 "🇩🇪DE | 🟢 | vless | @shh_proxy | 10",
                 "❔XX | 🟢 | vless | @rxv2ray | 15",
-                "🇺🇸US | 🔴 | vless | @proxy_kafee | 2",
-                "🇩🇪DE | 🔴 | vless | @proxy_kafee | 3",
-                "🇫🇮FI | 🟢 | vless | @V2rayCollector | 32",
+                "🇷🇺RU | 🟢 | vless | @proxy_kafee | 1",
+                "🇫🇮FI | 🟢 | vless | @V2rayCollector | 36",
                 "❔XX | 🟢 | vless | @Outline_Vpn | 12",
                 "🇫🇷FR | 🟢 | vless | @Outline_Vpn | 13",
-                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 2",
-                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 3",
+                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 4",
+                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 5",
                 "❔XX | 🟢 | vless | @v2rayngvpn | 9",
-                "❔XX | 🟢 | vless | @v2ray1_ng | 8",
+                "❔XX | 🟢 | vless | @v2ray1_ng | 9",
                 "❔XX | 🟢 | vless | @lrnbymaa | 5",
                 "❔XX | 🟢 | vless | @lrnbymaa | 6",
                 "❔XX | 🟢 | vless | @proxystore11 | 5",
@@ -236,11 +234,11 @@
             }
         },
         {
-            "tag": "🇺🇸US | 🔴 | vless | @proxy_kafee | 2",
+            "tag": "🇷🇺RU | 🟢 | vless | @proxy_kafee | 1",
             "type": "vless",
-            "server": "us.soonteam.online",
-            "server_port": 443,
-            "uuid": "73c92711-93a4-42cc-8407-a294ca4e4aaf",
+            "server": "141.133.200.109",
+            "server_port": 9443,
+            "uuid": "35b50be6-5a34-4128-88b5-bea0382f9a8e",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "multiplex": {
@@ -250,51 +248,22 @@
             },
             "tls": {
                 "enabled": true,
-                "server_name": "mongodb.com",
+                "server_name": "nether.lunavpn.one",
                 "insecure": true,
                 "disable_sni": false,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "SWC2DB9isx_I970FiPmw-NO-SGlt-2NfGoTadJ-v-TU",
-                    "short_id": "db"
+                    "public_key": "LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4",
+                    "short_id": "e927cb88fe53a2a9"
                 }
             }
         },
         {
-            "tag": "🇩🇪DE | 🔴 | vless | @proxy_kafee | 3",
-            "type": "vless",
-            "server": "vh-pan-21.kingmna.com",
-            "server_port": 31021,
-            "uuid": "a4b3ebb6-1bc4-452b-a30b-c3815dccf9ec",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "tls": {
-                "enabled": true,
-                "server_name": "aws.amazon.com",
-                "insecure": true,
-                "disable_sni": false,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ",
-                    "short_id": "b6195160d1118229"
-                }
-            }
-        },
-        {
-            "tag": "🇫🇮FI | 🟢 | vless | @V2rayCollector | 32",
+            "tag": "🇫🇮FI | 🟢 | vless | @V2rayCollector | 36",
             "type": "vless",
             "server": "fi-outgress.cdn.msemse.ru",
             "server_port": 443,
@@ -381,7 +350,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 2",
+            "tag": "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 4",
             "type": "vless",
             "server": "195.123.226.21",
             "server_port": 443,
@@ -410,7 +379,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 3",
+            "tag": "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 5",
             "type": "vless",
             "server": "15.204.97.219",
             "server_port": 23576,
@@ -468,7 +437,7 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vless | @v2ray1_ng | 8",
+            "tag": "❔XX | 🟢 | vless | @v2ray1_ng | 9",
             "type": "vless",
             "server": "108.165.164.112",
             "server_port": 9443,
